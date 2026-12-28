@@ -47,6 +47,12 @@ export const projects = [
   image('branding', 'lafath-logo.jpeg', 'Lafath', 'Logo and visual identity'),
   image('branding', 'Elvessora_logo-trim.png', 'Elvessora', 'Existing brand logo'),
 
+  video('reels', 'IMG_9069.MOV', 'Reel 9069', 'Vertical social video'),
+  video('reels', 'IMG_8683.MOV', 'Reel 8683', 'Vertical social video'),
+  video('reels', 'IMG_9243.MOV', 'Reel 9243', 'Vertical social video'),
+  video('reels', 'IMG_6499.MOV', 'Reel 6499', 'Vertical social video'),
+  video('reels', 'IMG_8457.MOV', 'Reel 8457', 'Vertical social video'),
+
   // Add only newly supplied videos here (include the file extension).
   // video('motion', 'new-video.mp4', 'Project title', 'Short description', '/work/videos/thumbnail.jpg'),
   // video('reels', 'new-reel.mp4', 'Project title', 'Short description'),
