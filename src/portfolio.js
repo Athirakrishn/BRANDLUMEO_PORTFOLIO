@@ -13,6 +13,10 @@ export const video = (category, file, title, description, poster) => ({
   id: category + '-' + file, category, type: 'video', src: '/work/videos/' + file, title, description, poster,
 })
 
+const aiVideo = (file, title, description, poster) => ({
+  id: 'motion-' + file, category: 'motion', type: 'video', src: '/work/ai%20videos/' + encodeURIComponent(file), title, description, poster,
+})
+
 export const projects = [
   image('posters', 'brandlumeo-cinematic-stories.jpeg', 'Cinematic stories', 'Video production promotion'),
   image('posters', 'brandlumeo-presentation-videos.jpeg', 'Presentation videos', 'BrandLumeo video presentation offer'),
@@ -49,6 +53,15 @@ export const projects = [
   image('branding', 'bestflowers_logo.jpeg', 'BestFlowers.ae', 'Logo and visual identity'),
 
   video('motion', 'eyetrack-preloader.mp4', 'Eyetrack — Preloader Animation', 'Brand intro motion graphics'),
+  aiVideo('COURSES_Diploma_Airline_Airport_…_23f5b493.mp4', 'Airline & Airport Diploma — Promo 1', 'AI course promotional video'),
+  aiVideo('COURSES_Diploma_Airline_Airport_…_71fc494a.mp4', 'Airline & Airport Diploma — Promo 2', 'AI course promotional video'),
+  aiVideo('Create_tulip_video_for_background_4dcf15ae.mp4', 'Tulip Background Visual', 'AI motion background reel'),
+  aiVideo('Creating_video_using_perfume_bottle_75d64ad0.mp4', 'Perfume Bottle Showcase', 'AI product reveal video'),
+  aiVideo('Eye_transforms_into_security_camera_12aee286.mp4', 'Eye to Security Camera', 'AI brand transformation reel'),
+  aiVideo('Florist_arranging_flowers_for_de…_23569cb7 (1).mp4', 'Florist Arranging Flowers', 'AI lifestyle promotional reel'),
+  aiVideo('Make_video_using_image_b642ab9e.mp4', 'AI Image-to-Video Reel', 'Motion graphics visual story'),
+  aiVideo('Perfume_bottle_hero_reveal_0d731b42.mp4', 'Perfume Hero Reveal', 'AI product launch visual'),
+  aiVideo('Screen%20Recording%202026-10-17%20152638_a5cd4453.mp4', 'Motion Showcase Recording', 'Screen recording demo'),
 
   video('reels', 'IMG_9069.MOV', 'Reel 9069', 'Vertical social video'),
   video('reels', 'IMG_8683.MOV', 'Reel 8683', 'Vertical social video'),
