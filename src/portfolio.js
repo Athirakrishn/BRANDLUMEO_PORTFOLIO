@@ -62,6 +62,13 @@ export const projects = [
   aiVideo('Make_video_using_image_b642ab9e.mp4', 'AI Image-to-Video Reel', 'Motion graphics visual story'),
   aiVideo('Perfume_bottle_hero_reveal_0d731b42.mp4', 'Perfume Hero Reveal', 'AI product launch visual'),
   aiVideo('Screen%20Recording%202026-10-17%20152638_a5cd4453.mp4', 'Motion Showcase Recording', 'Screen recording demo'),
+  aiVideo('3d_extrusion_reveal_airplane_air…_5772f316.mp4', '3D Airplane Reveal — 1', 'AI 3D extrusion motion visual'),
+  aiVideo('3d_extrusion_reveal_airplane_air…_5953ecdc.mp4', '3D Airplane Reveal — 2', 'AI 3D extrusion motion visual'),
+  aiVideo('3d_extrusion_reveal_airplane_int…_a06bc88b.mp4', '3D Airplane Interior Reveal', 'AI 3D extrusion motion visual'),
+  aiVideo('3D_logo_extrusion_reveal_95a338bd.mp4', '3D Logo Extrusion Reveal', 'AI 3D logo animation'),
+  aiVideo('Digital_marketing_agency_promoti…_ca4fcceb_t0-5.6.mp4', 'Digital Marketing Agency Promo', 'AI promotional reel'),
+  aiVideo('Image_of_coffee_in_cafe_e9ae4f64.mp4', 'Cafe Coffee Visual', 'AI lifestyle motion reel'),
+  aiVideo('Perfume_bottle_mist_slow_motion_c7771fdf.mp4', 'Perfume Mist Slow Motion', 'AI product motion visual'),
 
   video('reels', 'IMG_9069.MOV', 'Reel 9069', 'Vertical social video'),
   video('reels', 'IMG_8683.MOV', 'Reel 8683', 'Vertical social video'),
