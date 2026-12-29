@@ -46,6 +46,7 @@ export const projects = [
 
   image('branding', 'lafath-logo.jpeg', 'Lafath', 'Logo and visual identity'),
   image('branding', 'Elvessora_logo-trim.png', 'Elvessora', 'Existing brand logo'),
+  image('branding', 'bestflowers_logo.jpeg', 'BestFlowers.ae', 'Logo and visual identity'),
 
   video('reels', 'IMG_9069.MOV', 'Reel 9069', 'Vertical social video'),
   video('reels', 'IMG_8683.MOV', 'Reel 8683', 'Vertical social video'),
