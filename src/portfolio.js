@@ -48,6 +48,8 @@ export const projects = [
   image('branding', 'Elvessora_logo-trim.png', 'Elvessora', 'Existing brand logo'),
   image('branding', 'bestflowers_logo.jpeg', 'BestFlowers.ae', 'Logo and visual identity'),
 
+  video('motion', 'eyetrack-preloader.mp4', 'Eyetrack — Preloader Animation', 'Brand intro motion graphics'),
+
   video('reels', 'IMG_9069.MOV', 'Reel 9069', 'Vertical social video'),
   video('reels', 'IMG_8683.MOV', 'Reel 8683', 'Vertical social video'),
   video('reels', 'IMG_9243.MOV', 'Reel 9243', 'Vertical social video'),
